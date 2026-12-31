@@ -22,4 +22,8 @@ io.on("connection", (socket)=>{
     });
 });
 
+if (require.main === module) {
+    server.listen(PORT, () => console.log(`http://localhost:${PORT}`));
+}
+
 module.exports= server;
